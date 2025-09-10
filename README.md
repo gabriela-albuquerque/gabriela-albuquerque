@@ -25,14 +25,19 @@
 
 ---
 
-## 📌 Projetos em destaque  
+## 🚀 Projetos em Destaque
 
-🔹 **[ReactFlix](#)** → Aplicação SPA com React e consumo da API do TMDB.  
-🔹 **[Meteora](#)** → E-commerce fictício com gerenciamento de estado via Context API.  
-🔹 **[Organo](#)** → Organograma interativo com cadastro e gestão de colaboradores.  
-🔹 **[Weather App](#)** → Aplicativo de clima integrado à API da OpenWeather.  
+🔹 **[ReactFlix](https://react-flix-sandy.vercel.app/)**  
+Aplicação SPA construída com React e integração à API do TMDB, permitindo buscar, navegar e visualizar detalhes de filmes.  
 
-> Veja mais em 👉 [Meus repositórios](https://github.com/gabriela-albuquerque?tab=repositories)  
+🔹 **[Meteora](https://meteora-context-api-beta.vercel.app/)**  
+E-commerce fictício de moda com React e Context API, focado em gerenciamento global de estado e boas práticas de componentização.  
+
+🔹 **[Organo](https://organo-azure-theta.vercel.app/)**  
+Organizador de colaboradores em times, desenvolvido em React com TypeScript. Utiliza props, hooks, tipagem estática e renderização condicional.  
+
+🔹 **[React Weather](https://react-weather-gabriela.vercel.app/)**  
+Aplicativo de clima em React que consome a OpenWeather API, exibindo clima atual e previsão dos próximos dias com interface responsiva.
 
 ---
 
