@@ -12,32 +12,41 @@
 
 ---
 
-## 🚀 Tecnologias que uso no dia a dia  
+### 🚀 Tecnologias
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)  
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)  
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000)  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)  
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)  
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)  
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)  
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)  
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) 
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) 
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) 
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) 
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) 
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
 ---
 
-## 🚀 Projetos em Destaque
+## 📌 Projetos
 
-🔹 **[ReactFlix](https://react-flix-sandy.vercel.app/)**  
-Aplicação SPA construída com React e integração à API do TMDB, permitindo buscar, navegar e visualizar detalhes de filmes.  
+### 🎬 React Flix
+[![Deploy](https://img.shields.io/badge/VERCEL-000?style=for-the-badge&logo=vercel&logoColor=white)](https://react-flix-sandy.vercel.app/)  
+Aplicação para organizar e assistir trailers de filmes e séries. Feita com **React + React Router + Context API**.
 
-🔹 **[Meteora](https://meteora-context-api-beta.vercel.app/)**  
-E-commerce fictício de moda com React e Context API, focado em gerenciamento global de estado e boas práticas de componentização.  
+---
 
-🔹 **[Organo](https://organo-azure-theta.vercel.app/)**  
-Organizador de colaboradores em times, desenvolvido em React com TypeScript. Utiliza props, hooks, tipagem estática e renderização condicional.  
+### 🛍 Meteora Context API
+[![Deploy](https://img.shields.io/badge/VERCEL-000?style=for-the-badge&logo=vercel&logoColor=white)](https://meteora-context-api-beta.vercel.app/)  
+E-commerce responsivo com gerenciamento de estado via **Context API** e foco em usabilidade.
 
-🔹 **[React Weather](https://react-weather-gabriela.vercel.app/)**  
-Aplicativo de clima em React que consome a OpenWeather API, exibindo clima atual e previsão dos próximos dias com interface responsiva.
+---
+
+### 👩‍💼 Organo
+[![Deploy](https://img.shields.io/badge/VERCEL-000?style=for-the-badge&logo=vercel&logoColor=white)](https://organo-azure-theta.vercel.app/)  
+Organograma interativo para cadastro de colaboradores. Desenvolvido em **React**.
+
+---
+
+### 🌦 React Weather
+[![Deploy](https://img.shields.io/badge/VERCEL-000?style=for-the-badge&logo=vercel&logoColor=white)](https://react-weather-gabriela.vercel.app/)  
+App de clima que consome dados de API em tempo real. Construído com **React + consumo de API REST**.
 
 ---
 
