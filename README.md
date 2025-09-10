@@ -24,7 +24,7 @@
 
 ---
 
-## 📌 Projetos
+## 📌 Projetos em Destaque
 
 ### 🎬 React Flix
 [![Deploy](https://img.shields.io/badge/VERCEL-000?style=for-the-badge&logo=vercel&logoColor=white)](https://react-flix-sandy.vercel.app/)  
