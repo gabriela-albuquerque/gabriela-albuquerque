@@ -28,7 +28,7 @@
 
 ### 🎬 React Flix
 [![Deploy](https://img.shields.io/badge/VERCEL-000?style=for-the-badge&logo=vercel&logoColor=white)](https://react-flix-sandy.vercel.app/)  
-Aplicação para organizar e assistir trailers de filmes e séries. Feita com **React + React Router + Context API**.
+Catálogo de filmes que permite explorar, buscar e visualizar detalhes. Feito com **React + React Router + Context API**.
 
 ---
 
